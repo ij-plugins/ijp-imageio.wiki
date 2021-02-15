@@ -37,8 +37,10 @@ IJP ImageIO plugins are inserted into ImageJ menu in the following locations.
 Installation
 ------------
 
-Download latest binary release of ijp-imageio from [Releases](https://github.com/ij-plugins/ijp-imageio/releases) page. 
-Copy `ijp_imageio-<version>.jar` to ImageJ plugins directory. You can find location of ImageJ plugins directory by selecting "Plugins">"Utilities">"ImageJ Properties", look for value of tag "plugins dir" near the bottom of the displayed Properties' window.
-Restart ImageJ to load newly installed plugins.
+1. Download the latest binary release of ijp-imageio from [Releases](https://github.com/ij-plugins/ijp-imageio/releases) page: `ijp_imageio-<version>.jar`
+
+2. Copy `ijp_imageio-<version>.jar` to ImageJ plugins directory. You can find location of ImageJ plugins directory by selecting "Plugins">"Utilities">"ImageJ Properties", look for value of tag "plugins dir" near the bottom of the displayed Properties' window. 
+   
+3. Restart ImageJ to load newly installed plugins.
 
 
